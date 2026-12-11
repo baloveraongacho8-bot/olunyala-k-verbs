@@ -1,19 +1,19 @@
-# DICTIONARY OF OLUNYALA (K) – ENGLISH VERBS
-## EMBAYUUSI
+# Dictionary of Olunyala (K) Verbs — Embayuusi
 
-**Authors:** Balovera Edwin Ongacho and Erick Khavala Makokha
+A searchable online reference compiled by **Balovera Edwin Ongacho** and **Erick Khavala Makokha**.
 
-This is the public project home for the *Dictionary of Olunyala (K) – English Verbs (Embayuusi)*.
+## Files
+- `index.html` — maroon-themed searchable website.
+- `entries.json` — structured searchable records extracted from the authors' manuscript.
+- `dictionary-source.txt` — text-readable extraction of the manuscript.
+- `COPYRIGHT.md` — rights and reuse notice.
 
-The authors' manuscript documents Olunyala (K) verbs in infinitive form and includes phonetic transcription, English meanings, examples, proverbs and figurative expressions. Its introductory notes explain orthographic conventions, vowel length, tone marking and verb formation.
+The data contains **4,055 numbered entries**, matching the numbering in the uploaded manuscript. Original spelling, phonetic forms, definitions, examples and proverbs are retained in each entry's source text. Some numbered items in the manuscript have unusual or incomplete headword text; they have not been silently corrected.
 
-**Publication status:** The source manuscript and verified searchable edition are being prepared. Until those files are added, this repository is not yet the complete online dictionary.
+The searchable extraction is a reading aid and does not replace the authors' original formatted manuscript.
 
-### Citation
-Ongacho, B. E., & Makokha, E. K. *Dictionary of Olunyala (K) – English Verbs (Embayuusi).* Authors' manuscript.
+## Enable GitHub Pages
+Repository Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
 
-### Corrections and contributions
-Propose corrections, examples, tone information and community-verified meanings for author review. Do not silently alter entries.
-
-### Rights
-See [COPYRIGHT.md](COPYRIGHT.md). Public access does not grant permission for commercial reuse, redistribution or AI-model training.
+## Citation
+Ongacho, Balovera Edwin, and Erick Khavala Makokha. *Dictionary of Olunyala (K) Verbs (Embayuusi).*
